@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <color name="purple_navy">#2E2A5E</color>
+        <color name="purple_dark">#1E1B3A</color>
+        <color name="purple_light">#6C63FF</color>
+
+        <color name="hadir">#22C55E</color>
+        <color name="izin">#F59E0B</color>
+        <color name="sakit">#EF4444</color>
+        <color name="alpa">#8B5CF6</color>
+
+
+        <color name="success">#22C55E</color>
+        <color name="warning">#F59E0B</color>
+        <color name="danger">#EF4444</color>
+
+
+        <color name="blue_card">#4F46E5</color>
+        <color name="green_card">#22C55E</color>
+        <color name="orange_card">#F59E0B</color>
+
+        <color name="purple_card">#3D3792</color>
+        <color name="gray">#CFCFCF</color>
+
+        <color name="red_profile">#E11D48</color>
+         <color name="green">#22C55E</color>
+        <color name="orange">#F97316</color>
+        <color name="red">#EF4444</color>
+
+
+
+</resources>
+
